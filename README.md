@@ -16,6 +16,13 @@ This project analyzes a multi-dimensional dataset—spanning customer demographi
 
 # 🎯Project Roadmap and Details
 
+- Database Tables
+- Step 1: Data Extraction
+- Step 2: Data Cleaning: NumPy + Pandas
+- Step 3: Feature Engineering: NumPy + Pandas
+- Step 4: Data Analysis: NumPy + Pandas
+- Step 5: Data Visualisation: Matplotlib + Seaborn
+- Step 6: Key Insights
 ### Database Tables<br><br>
 <img width="735" height="349" alt="image" src="https://github.com/user-attachments/assets/e915ab7a-09cf-451d-acd8-0dfe046786bd" />
 
