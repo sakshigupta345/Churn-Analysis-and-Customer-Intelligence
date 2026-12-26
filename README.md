@@ -31,10 +31,13 @@ This project analyzes a multi-dimensional dataset—spanning customer demographi
 
 ### Step 2: Data Cleaning: NumPy + Pandas
 - changed data types, renamed columns, handled missing values
+- [Python Script](https://github.com/sakshigupta345/Churn-Analysis-and-Customer-Intelligence/blob/52f76cf583a87a092876bf11740e1eb1ab660036/Churn_analysis.ipynb)
 
 ### Step 3: Feature Engineering: NumPy + Pandas
 - created calculated columns, data transformation
 - encoding to calculate correlation between different parameters
+- [Python Script](https://github.com/sakshigupta345/Churn-Analysis-and-Customer-Intelligence/blob/52f76cf583a87a092876bf11740e1eb1ab660036/Churn_analysis.ipynb)
+
 
 ### Step 4. Data Analysis: NumPy + Pandas
 - calculated churn/retention rate, ARPU(average revenue per user) etc (shown below)
